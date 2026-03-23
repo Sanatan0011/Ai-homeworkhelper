@@ -1,0 +1,23 @@
+# Flask Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# Google Gemini
+google-generativeai==0.3.0
+
+# Environment Management
+python-dotenv==1.0.0
+
+# Optional (for future enhancements)
+# Image processing (for Gemini Vision)
+
+
+# OCR support (for image questions)
+pytesseract==0.3.10
+
+# Async support
+aiohttp==3.9.1
+
+# Utility libraries
+requests==2.31.0
+numpy==1.23.5

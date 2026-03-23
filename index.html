@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Homework Helper - Powered by Gemini</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Include Highlight.js for code syntax highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-container">
+                <i class="fas fa-robot logo-icon"></i>
+                <h1>AI Homework Helper</h1>
+            </div>
+            <p class="subtitle">Get instant help with your homework using Google Gemini AI</p>
+        </header>
+
+        <main class="main-content">
+            <section class="input-section">
+                <div class="subject-selector">
+                    <label for="subject">Select Subject:</label>
+                    <select id="subject">
+                        <option value="general">General Help</option>
+                        <option value="math">Mathematics</option>
+                        <option value="science">Science</option>
+                        <option value="history">History</option>
+                        <option value="english">English/Literature</option>
+                        <option value="coding">Programming</option>
+                    </select>
+                </div>
+                
+                <div class="question-box">
+                    <textarea id="question-input" placeholder="Type your homework question here..."></textarea>
+                    <div class="action-buttons">
+                        <button id="voice-btn" class="icon-btn" title="Voice Input">
+                            <i class="fas fa-microphone"></i>
+                        </button>
+                        <button id="image-btn" class="icon-btn" title="Upload Image">
+                            <i class="fas fa-camera"></i>
+                        </button>
+                        <button id="clear-btn" class="icon-btn" title="Clear">
+                            <i class="fas fa-trash-alt"></i>
+                        </button>
+                        <button id="submit-btn" class="primary-btn">
+                            <i class="fas fa-paper-plane"></i> Get Answer
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="response-section">
+                <div class="response-header">
+                    <h2><i class="fas fa-lightbulb"></i> AI Response</h2>
+                    <div class="response-controls">
+                        <span id="response-time" class="time-display"></span>
+                        <div class="loader hidden" id="loader">
+                            <div class="dot-flashing"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="response-content" id="response-content">
+                    <div class="placeholder">
+                        <i class="fas fa-comment-dots"></i>
+                        <p>Your answer will appear here...</p>
+                    </div>
+                </div>
+                <div class="response-actions">
+                    <button id="copy-btn" class="secondary-btn">
+                        <i class="far fa-copy"></i> Copy
+                    </button>
+                    <button id="save-btn" class="secondary-btn">
+                        <i class="far fa-save"></i> Save
+                    </button>
+                    <button id="feedback-btn" class="secondary-btn">
+                        <i class="far fa-thumbs-up"></i> Feedback
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <p>Powered by Google Gemini AI</p>
+                <div class="footer-links">
+                    <a href="#" id="privacy-link">Privacy Policy</a>
+                    <a href="#" id="terms-link">Terms of Service</a>
+                    <a href="#" id="help-link">Help</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Hidden file input for image uploads -->
+    <input type="file" id="file-input" accept="image/*" style="display: none;">
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
